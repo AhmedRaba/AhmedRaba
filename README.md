@@ -20,10 +20,11 @@
   <a href="https://www.linkedin.com/in/ahmedraba/" target="_blank">
     <img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"/>
   </a>
-  <a href="https://drive.google.com/file/d/18aeUr8TOywvPNNgkOtR89_FTF5skSF5P/view?usp=drive_link" target="_blank">
+  <a href="https://drive.google.com/file/d/1OMPtrKuN_CYDskwA3wbKLJ9LIoxd4xHo/view?usp=sharing" target="_blank">
     <img src="https://img.shields.io/badge/Resume-34A853?style=for-the-badge&logo=google-drive&logoColor=white" alt="Resume"/>
   </a>
 </p>
+
 
 ---
 
