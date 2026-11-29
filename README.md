@@ -1,8 +1,6 @@
 <h1><img src="assets/header.webp" width="100%" alt="Ahmed Raba · Android developer"></h1>
 
-I’m an Android developer with experience shipping production apps and improving them after launch.
-
-[Published apps](#published-apps) · [Waraqy](#currently-building) · [Public code](#public-code) · [Contact me](#contact-me)
+I’m an Android developer. I’ve shipped features for Wasla, a networking app for performing artists, and Amel Tech, a home-services app with 1,000+ downloads on Google Play.
 
 ## Published apps
 
